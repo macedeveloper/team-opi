@@ -9,6 +9,7 @@
 using namespace std;
 int main() {
     int choice;
+    double r;
 
     do {
         cout << "\n=== Командный проект: сборник расчётов ===\n";
@@ -23,7 +24,7 @@ int main() {
         switch (choice) {
             // === БЛОК ОБРАБОТКИ: каждый участник добавляет свои case ===
             case 1:
-                double r;
+                
                 cout << "Введите радиус круга r: ";
                 cin >> r;
                 if (r < 0) {
@@ -33,7 +34,6 @@ int main() {
                 }
                 break;
     	    case 2:
-                double r;
                 cout << "Введите радиус круга r: ";
                 cin >> r;
                 if (r < 0) {
