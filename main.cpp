@@ -8,6 +8,8 @@
 
 using namespace std;
 int main() {
+    std::setlocale(LC_ALL, ".UTF8");
+
     int choice;
     double a, b;
 
