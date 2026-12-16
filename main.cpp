@@ -22,28 +22,26 @@ int main() {
 
         switch (choice) {
             // === БЛОК ОБРАБОТКИ: каждый участник добавляет свои case ===
-            case 1: {
-        	double r;
-        	cout << "Введите радиус круга r: ";
-        	cin >> r;
-        	if (r < 0) {
-            		cout << "Ошибка: радиус не может быть отрицательным.\n";
-        	} else {
-            		cout << "Площадь круга S = " << circleArea(r) << "\n";
-        	}
-        	break;
-            }
-    	    case 2: {
-        	double r;
-        	cout << "Введите радиус круга r: ";
-        	cin >> r;
-        	if (r < 0) {
-            		cout << "Ошибка: радиус не может быть отрицательным.\n";
-        	} else {
-            		cout << "Длина окружности L = " << circleCircumference(r) << "\n";
-        	}
-        	break;
-            }
+            case 1:
+                double r;
+                cout << "Введите радиус круга r: ";
+                cin >> r;
+                if (r < 0) {
+                    cout << "Ошибка: радиус не может быть отрицательным.\n";
+                } else {
+                    cout << "Площадь круга S = " << circleArea(r) << "\n";
+                }
+                break;
+    	    case 2:
+                double r;
+                cout << "Введите радиус круга r: ";
+                cin >> r;
+                if (r < 0) {
+                    cout << "Ошибка: радиус не может быть отрицательным.\n";
+                } else {
+                    cout << "Длина окружности L = " << circleCircumference(r) << "\n";
+                }
+                break;
             // === КОНЕЦ БЛОКА ОБРАБОТКИ ===
             case 0:
                 cout << "Работа завершена.\n";
